@@ -98,10 +98,9 @@ Through this task, I explored how AI tools can help transform an idea into a com
 
 ## 👩‍💻 Created By
 
-**Nireeksha N Shetty**
+Nireeksha N Shetty
 
-GitHub: [Nireeksha-N-Shetty](https://github.com/Nireeksha-N-Shetty)
-
----
+BCA Student
+Dr. B. B. Hegde First Grade College, Kundapura
 
 ⭐ Thank you for visiting AI Hub!
