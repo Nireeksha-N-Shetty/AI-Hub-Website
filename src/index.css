@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --color-brand-indigo: #4f46e5;
+  --color-brand-blue: #2563eb;
+  --color-brand-violet: #7c3aed;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #0b1220;
+    background-color: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    letter-spacing: -0.025em;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #4f46e5;
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: rgba(79, 70, 229, 0.14);
+    color: #1e1b4b;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.hero-ambient {
+  background-color: #fcfdff;
+  background-image:
+    radial-gradient(ellipse 60% 55% at 88% 8%, rgba(124, 58, 237, 0.11), transparent 62%),
+    radial-gradient(ellipse 52% 48% at 12% 16%, rgba(37, 99, 235, 0.09), transparent 60%),
+    radial-gradient(ellipse 55% 42% at 52% 100%, rgba(79, 70, 229, 0.06), transparent 68%);
+}
+
+.hero-dot-matrix {
+  background-image: radial-gradient(rgba(79, 70, 229, 0.11) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.12) 65%, transparent);
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.12) 65%, transparent);
+}
+
+.section-band {
+  background-color: #f6f8fc;
+  background-image:
+    radial-gradient(ellipse 45% 40% at 95% 0%, rgba(124, 58, 237, 0.05), transparent 65%),
+    radial-gradient(ellipse 40% 45% at 0% 100%, rgba(37, 99, 235, 0.05), transparent 65%);
+}
+
+.soft-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.accent-gradient-text {
+  background: linear-gradient(120deg, #1d4ed8 0%, #4f46e5 45%, #7c3aed 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.accent-gradient-bg {
+  background: linear-gradient(125deg, #2563eb 0%, #4f46e5 52%, #7c3aed 100%);
+}
+
+.btn-primary-elevated {
+  background: linear-gradient(125deg, #2563eb 0%, #4f46e5 52%, #7c3aed 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24),
+    0 1px 2px rgba(15, 23, 42, 0.12),
+    0 8px 20px -6px rgba(79, 70, 229, 0.42);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 180ms cubic-bezier(0.16, 1, 0.3, 1),
+    filter 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-primary-elevated:hover {
+  filter: brightness(1.04);
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.28),
+    0 2px 4px rgba(15, 23, 42, 0.12),
+    0 12px 26px -6px rgba(79, 70, 229, 0.48);
+}
+
+.btn-primary-elevated:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.surface-card {
+  background: #ffffff;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.03),
+    0 6px 20px -12px rgba(15, 23, 42, 0.07);
+}
+
+.tool-card-hover {
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.tool-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.04),
+    0 16px 36px -14px rgba(79, 70, 229, 0.16);
+}
+
+.footer-horizon {
+  background-color: #080c1c;
+  background-image:
+    radial-gradient(ellipse 55% 40% at 50% 0%, rgba(79, 70, 229, 0.18), transparent 70%),
+    radial-gradient(ellipse 35% 30% at 85% 15%, rgba(37, 99, 235, 0.1), transparent 65%);
+}
+
+.modal-backdrop {
+  background: rgba(11, 18, 32, 0.52);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}

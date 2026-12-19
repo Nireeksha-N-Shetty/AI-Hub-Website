@@ -1,0 +1,6 @@
+{
+  "name": "AI Hub – Discover the Power of Artificial Intelligence",
+  "description": "A centralized AI tools discovery platform helping students, developers, creators, professionals, and beginners explore, compare, and visit verified Artificial Intelligence tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
