@@ -2,6 +2,7 @@ import { useMemo, useRef, useState } from 'react';
 import { ArrowRight, ArrowUpRight, Search, X } from 'lucide-react';
 import type { AITool } from '../types/tool';
 import { getCategoryById } from '../data/tools';
+import heroImage from '../assets/images/hero_ai_discovery_1797613957172.jpg';
 
 interface HeroProps {
   searchQuery: string;
@@ -19,7 +20,7 @@ interface HeroProps {
   };
 }
 
-const HERO_IMAGE_SRC = '/src/assets/images/hero_ai_discovery_1797613957172.jpg';
+const HERO_IMAGE_SRC = heroImage;
 
 const QUICK_SEARCH_SUGGESTIONS = ['Coding', 'Writing', 'Image', 'Research', 'Free'];
 

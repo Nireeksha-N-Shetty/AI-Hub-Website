@@ -2,13 +2,14 @@ import { useState } from 'react';
 import { CheckCircle2, Mail, PlusCircle, Send } from 'lucide-react';
 import { CATEGORIES, getCategoryById } from '../data/tools';
 import type { CategoryId, PricingModel, ToolSuggestion } from '../types/tool';
+import contactImage from '../assets/images/contact_harmony_prism_1797613958513.jpg';
 
 interface ContactProps {
   suggestions: ToolSuggestion[];
   onAddSuggestion: (suggestion: ToolSuggestion) => void;
 }
 
-const CONTACT_IMAGE_SRC = '/src/assets/images/contact_harmony_prism_1797613958513.jpg';
+const CONTACT_IMAGE_SRC = contactImage;
 
 type TabMode = 'contact' | 'suggest';
 

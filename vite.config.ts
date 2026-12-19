@@ -4,14 +4,12 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig({
-  base: '/AI-Hub-Website/',
-
-  plugins: [react()],
-  server: {
-    host: '0.0.0.0',
-  },
-});
+export default defineConfig(() => {
+  return {
+    base: '/AI-Hub-Website/',
+    plugins: [
+      react(),
+      tailwindcss(),
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
@@ -43,6 +41,7 @@ export default defineConfig({
       },
     },
     server: {
+      host: '0.0.0.0',
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
       // Do not modify—file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',

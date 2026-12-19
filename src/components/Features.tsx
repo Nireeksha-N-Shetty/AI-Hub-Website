@@ -1,7 +1,9 @@
 import { useState } from 'react';
 import { Bookmark, ExternalLink, Filter, Layers, Lightbulb, Scale } from 'lucide-react';
 
-const FEATURES_IMAGE_SRC = '/src/assets/images/features_curated_grid_1797613958121.jpg';
+import featuresImage from '../assets/images/features_curated_grid_1797613958121.jpg';
+
+const FEATURES_IMAGE_SRC = featuresImage;
 
 const SECONDARY_FEATURES = [
   {

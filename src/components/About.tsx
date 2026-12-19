@@ -1,7 +1,9 @@
 import { useState } from 'react';
 import { Check, Compass, Target } from 'lucide-react';
 
-const ABOUT_IMAGE_SRC = '/src/assets/images/about_ai_studio_1797613957960.jpg';
+import aboutImage from '../assets/images/about_ai_studio_1797613957960.jpg';
+
+const ABOUT_IMAGE_SRC = aboutImage;
 
 const WHY_AI_HUB = [
   {
